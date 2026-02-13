@@ -113,12 +113,6 @@ export function Footer() {
                   noiteacoperiml@gmail.com
                 </a>
               </div>
-              <div className="flex items-start gap-2">
-                <MapPin className="h-4 w-4 mt-0.5" />
-                <span>
-                  Strada Sfinții Constantin și Elena nr. 30, Sector 1, București
-                </span>
-              </div>
             </div>
           </div>
 

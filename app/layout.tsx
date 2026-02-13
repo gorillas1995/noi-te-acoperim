@@ -45,18 +45,19 @@ export default function RootLayout({
   return (
     <html lang="ro">
       <head>
-        {/* Google tag (gtag.js) - loads Google Ads tag on every page */}
+        {/* Google tag (gtag.js) - loads Google Ads on every page */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-444007051"
+          src="https://www.googletagmanager.com/gtag/js?id=AW-17952447880"
           strategy="afterInteractive"
         />
 
-        {/* Initialize gtag and configure with your Google Ads ID */}
+        {/* Initialize gtag and configure Google Ads IDs */}
         <Script id="gtag-init" strategy="afterInteractive">
           {`
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('config', 'AW-17952447880');
     gtag('config', 'AW-444007051');
   `}
         </Script>
